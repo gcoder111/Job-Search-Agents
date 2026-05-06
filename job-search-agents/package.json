@@ -1,0 +1,23 @@
+{
+  "name": "job-search-agents",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "run": "node app/run.js",
+    "run:cached": "node app/run.js --cached",
+    "auth:portal": "node app/experiments/portal-storage-state.js",
+    "auth:persistent": "node app/experiments/portal-persistent-context.js",
+    "auth:linkedin": "node app/experiments/linkedin-storage-state.js",
+    "auth:elempleo": "node app/experiments/portal-storage-state.js elempleo",
+    "auth:computrabajo:persistent": "node app/experiments/portal-persistent-context.js computrabajo",
+    "probe:platforms": "node app/experiments/platform-search-probe.js",
+    "probe:platform-keywords": "node app/experiments/platform-keyword-batch.js --all-profile-keywords",
+    "probe:post-login": "node app/experiments/post-login-search.js",
+    "schedule:install": "powershell -ExecutionPolicy Bypass -File scripts/install-scheduled-task.ps1"
+  },
+  "dependencies": {
+    "playwright": "^1.54.1"
+  }
+}

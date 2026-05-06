@@ -1,0 +1,6 @@
+auth-state/
+persistent-profiles/
+results/
+node_modules/
+playwright-report/
+test-results/

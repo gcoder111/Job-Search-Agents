@@ -1,0 +1,135 @@
+{
+  "runId": "2026-05-04T15-34-33-405Z",
+  "keyword": "compliance",
+  "selectedSourceCount": 21,
+  "selectedJobs": [],
+  "discardedJobs": [],
+  "sourceStatuses": [
+    {
+      "sourceId": "linkedin-com",
+      "displayName": "linkedin.com",
+      "status": "error",
+      "note": "ENOENT: no such file or directory, open 'C:\\Users\\danie\\codex-worktrees\\2026-05-04_100257 Project Job Search Agents\\job-search-agents\\results\\post-login-search-compliance.json'"
+    },
+    {
+      "sourceId": "magneto365-com",
+      "displayName": "magneto365.com",
+      "status": "blocked",
+      "note": "Generic public-board extraction is not implemented yet for this source."
+    },
+    {
+      "sourceId": "co-computrabajo-com",
+      "displayName": "co.computrabajo.com",
+      "status": "error",
+      "note": "ENOENT: no such file or directory, open 'C:\\Users\\danie\\codex-worktrees\\2026-05-04_100257 Project Job Search Agents\\job-search-agents\\results\\post-login-search-compliance.json'"
+    },
+    {
+      "sourceId": "adecco-com",
+      "displayName": "adecco.com",
+      "status": "blocked",
+      "note": "Generic public-board extraction is not implemented yet for this source."
+    },
+    {
+      "sourceId": "michaelpage-com-co",
+      "displayName": "michaelpage.com.co",
+      "status": "blocked",
+      "note": "Generic public-board extraction is not implemented yet for this source."
+    },
+    {
+      "sourceId": "elempleo-com",
+      "displayName": "elempleo.com",
+      "status": "error",
+      "note": "ENOENT: no such file or directory, open 'C:\\Users\\danie\\codex-worktrees\\2026-05-04_100257 Project Job Search Agents\\job-search-agents\\results\\post-login-search-compliance.json'"
+    },
+    {
+      "sourceId": "banco-de-bogota-external",
+      "displayName": "Banco de Bogotá external jobs",
+      "status": "error",
+      "note": "ENOENT: no such file or directory, open 'C:\\Users\\danie\\codex-worktrees\\2026-05-04_100257 Project Job Search Agents\\job-search-agents\\results\\post-login-search-compliance.json'"
+    },
+    {
+      "sourceId": "banco-av-villas-official",
+      "displayName": "Banco AV Villas",
+      "status": "blocked",
+      "note": "ATS page extraction is not implemented yet for this source."
+    },
+    {
+      "sourceId": "banco-caja-social-external",
+      "displayName": "Banco Caja Social external jobs",
+      "status": "blocked",
+      "note": "ATS page extraction is not implemented yet for this source."
+    },
+    {
+      "sourceId": "scotiabank-colpatria-external",
+      "displayName": "Scotiabank Colpatria external jobs",
+      "status": "blocked",
+      "note": "ATS page extraction is not implemented yet for this source."
+    },
+    {
+      "sourceId": "citibank-colombia-citi-official",
+      "displayName": "Citibank Colombia / Citi",
+      "status": "blocked",
+      "note": "ATS page extraction is not implemented yet for this source."
+    },
+    {
+      "sourceId": "banco-santander-colombia-official",
+      "displayName": "Banco Santander Colombia",
+      "status": "blocked",
+      "note": "ATS page extraction is not implemented yet for this source."
+    },
+    {
+      "sourceId": "axa-colpatria-seguros-official",
+      "displayName": "AXA Colpatria Seguros",
+      "status": "blocked",
+      "note": "ATS page extraction is not implemented yet for this source."
+    },
+    {
+      "sourceId": "chubb-seguros-colombia-official",
+      "displayName": "Chubb Seguros Colombia",
+      "status": "blocked",
+      "note": "ATS page extraction is not implemented yet for this source."
+    },
+    {
+      "sourceId": "metlife-colombia-official",
+      "displayName": "MetLife Colombia",
+      "status": "blocked",
+      "note": "ATS page extraction is not implemented yet for this source."
+    },
+    {
+      "sourceId": "janssen-cilag-johnson-johnson-innovative-medicine-official",
+      "displayName": "Janssen Cilag / Johnson & Johnson Innovative Medicine",
+      "status": "blocked",
+      "note": "ATS page extraction is not implemented yet for this source."
+    },
+    {
+      "sourceId": "laboratorios-baxter-official",
+      "displayName": "Laboratorios Baxter",
+      "status": "blocked",
+      "note": "ATS page extraction is not implemented yet for this source."
+    },
+    {
+      "sourceId": "glaxosmithkline-colombia-official",
+      "displayName": "GlaxoSmithKline Colombia",
+      "status": "blocked",
+      "note": "ATS page extraction is not implemented yet for this source."
+    },
+    {
+      "sourceId": "pisa-farmaceutica-de-colombia-external",
+      "displayName": "Pisa Farmaceutica de Colombia external jobs",
+      "status": "blocked",
+      "note": "ATS page extraction is not implemented yet for this source."
+    },
+    {
+      "sourceId": "takeda-colombia-official",
+      "displayName": "Takeda Colombia",
+      "status": "blocked",
+      "note": "ATS page extraction is not implemented yet for this source."
+    },
+    {
+      "sourceId": "fresenius-kabi-colombia-external",
+      "displayName": "Fresenius Kabi Colombia external jobs",
+      "status": "blocked",
+      "note": "ATS page extraction is not implemented yet for this source."
+    }
+  ]
+}
